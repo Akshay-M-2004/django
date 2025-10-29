@@ -3,5 +3,5 @@ from django.urls import path, include
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('api/', include('students.urls')),   # ✅ Correct way to include app URLs
+    path('api/students/', include('students.urls')),  # ✅ Include students app routes
 ]
